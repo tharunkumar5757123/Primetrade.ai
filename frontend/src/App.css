@@ -1,0 +1,356 @@
+.app-shell {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(245, 167, 66, 0.22), transparent 28%),
+    radial-gradient(circle at right center, rgba(14, 116, 144, 0.18), transparent 22%),
+    linear-gradient(135deg, #f5efe3 0%, #edf3f8 55%, #f6f8fb 100%);
+}
+
+.ambient {
+  position: absolute;
+  width: 26rem;
+  height: 26rem;
+  border-radius: 999px;
+  filter: blur(60px);
+  opacity: 0.45;
+}
+
+.ambient-left {
+  background: #e7a62c;
+  top: -9rem;
+  left: -6rem;
+}
+
+.ambient-right {
+  background: #4b89a8;
+  right: -8rem;
+  bottom: -6rem;
+}
+
+.layout {
+  position: relative;
+  z-index: 1;
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+  display: grid;
+  grid-template-columns: 1.05fr 1.35fr;
+  gap: 1.5rem;
+}
+
+.hero-panel,
+.workspace-panel,
+.panel,
+.auth-card {
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+  backdrop-filter: blur(16px);
+}
+
+.hero-panel {
+  padding: 2rem;
+  border-radius: 30px;
+  background: rgba(255, 251, 245, 0.82);
+}
+
+.eyebrow,
+.panel-label {
+  margin: 0 0 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.72rem;
+  color: #8e4d11;
+}
+
+.hero-panel h1,
+.panel h2,
+.auth-card h2 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4.6rem);
+  line-height: 0.95;
+}
+
+.hero-copy {
+  margin: 1.25rem 0 0;
+  max-width: 32rem;
+  color: #43515e;
+  font-size: 1.05rem;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.hero-links a,
+.ghost-button,
+.task-actions button,
+.mode-switch button,
+.primary-button {
+  border-radius: 999px;
+}
+
+.hero-links a {
+  text-decoration: none;
+  color: #102436;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 0.8rem 1.1rem;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.stat-grid article,
+.credentials,
+.task-card,
+.user-card {
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  border-radius: 22px;
+  padding: 1rem 1.1rem;
+}
+
+.stat-grid span {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.stat-grid small,
+.credentials p,
+.task-meta,
+.user-card p,
+.empty-state {
+  color: #55606d;
+}
+
+.credentials {
+  margin-top: 2rem;
+}
+
+.workspace-panel {
+  padding: 1.25rem;
+  border-radius: 30px;
+  background: rgba(244, 248, 251, 0.85);
+}
+
+.auth-card,
+.panel {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 26px;
+  padding: 1.25rem;
+}
+
+.mode-switch {
+  display: inline-flex;
+  gap: 0.5rem;
+  padding: 0.35rem;
+  background: #f0ece3;
+  border-radius: 999px;
+  margin-bottom: 1.25rem;
+}
+
+.mode-switch button,
+.ghost-button,
+.task-actions button {
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: white;
+  color: #102436;
+}
+
+.mode-switch button.active,
+.primary-button {
+  background: linear-gradient(135deg, #183d58, #165f78);
+  color: white;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+label {
+  display: grid;
+  gap: 0.45rem;
+  font-weight: 600;
+  color: #21303d;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+  font: inherit;
+  background: rgba(255, 255, 255, 0.92);
+  box-sizing: border-box;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.primary-button,
+.ghost-button,
+.task-actions button {
+  padding: 0.85rem 1.15rem;
+  font: inherit;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.profile-panel,
+.panel-head,
+.task-topline,
+.task-actions,
+.split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.split {
+  align-items: stretch;
+}
+
+.split label {
+  flex: 1;
+}
+
+.role-pill,
+.status {
+  text-transform: capitalize;
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.role-pill {
+  background: #e7f0f6;
+  color: #165f78;
+}
+
+.full-span {
+  grid-column: 1 / -1;
+}
+
+.task-list,
+.user-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.task-topline {
+  align-items: flex-start;
+}
+
+.task-topline h3,
+.user-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.task-card p {
+  color: #31404d;
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+}
+
+.status.todo {
+  background: #fff1da;
+  color: #9a5800;
+}
+
+.status.in_progress {
+  background: #def2fb;
+  color: #115b75;
+}
+
+.status.done {
+  background: #dff7e5;
+  color: #236b38;
+}
+
+.flash {
+  margin-bottom: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  font-weight: 600;
+}
+
+.flash.success {
+  background: #e3f8e8;
+  color: #226338;
+}
+
+.flash.error {
+  background: #ffe1e1;
+  color: #983535;
+}
+
+.empty-state {
+  padding: 1.4rem;
+  text-align: center;
+  border: 1px dashed rgba(15, 23, 42, 0.12);
+  border-radius: 18px;
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-panel h1,
+  .panel h2 {
+    font-size: clamp(1.8rem, 8vw, 3.5rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .layout {
+    width: min(100% - 1rem, 1180px);
+    padding: 0.75rem 0 1.5rem;
+  }
+
+  .hero-panel,
+  .workspace-panel,
+  .panel,
+  .auth-card {
+    border-radius: 22px;
+  }
+
+  .profile-panel,
+  .panel-head,
+  .task-actions,
+  .split {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
